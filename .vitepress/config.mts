@@ -28,7 +28,9 @@ export default defineConfig({
     root: {
       label: 'English',
       lang: 'en',
-      description: 'Android without Google: Material You apps, a flexible launcher and on-device AI, based on GrapheneOS',
+      description:
+        'Android firmware in development for Pixel, based on GrapheneOS. ' +
+        'Material You apps and on-device machine learning.',
       themeConfig: {
         nav: [
           { text: 'Docs', link: '/docs/vs-grapheneos' },
@@ -45,6 +47,10 @@ export default defineConfig({
             items: [
               { text: 'Differences from GrapheneOS', link: '/docs/vs-grapheneos' },
               { text: 'Threat model', link: '/docs/threat-model' },
+              {
+                text: 'On-device machine learning',
+                link: '/docs/on-device-ml'
+              },
               { text: 'FAQ', link: '/docs/faq' }
             ]
           },
@@ -96,7 +102,9 @@ export default defineConfig({
       label: 'Русский',
       lang: 'ru',
       link: '/ru/',
-      description: 'Android без Google: приложения Material You, гибкий лаунчер и локальный ИИ, на базе GrapheneOS',
+      description:
+        'Прошивка Android для Pixel на базе GrapheneOS в разработке. ' +
+        'Приложения Material You и машинное обучение на устройстве.',
       themeConfig: {
         nav: [
           { text: 'Документация', link: '/ru/docs/vs-grapheneos' },
@@ -111,6 +119,10 @@ export default defineConfig({
             items: [
               { text: 'Отличия от GrapheneOS', link: '/ru/docs/vs-grapheneos' },
               { text: 'Модель угроз', link: '/ru/docs/threat-model' },
+              {
+                text: 'Машинное обучение на устройстве',
+                link: '/ru/docs/on-device-ml'
+              },
               { text: 'FAQ', link: '/ru/docs/faq' }
             ]
           },
@@ -171,6 +183,13 @@ export default defineConfig({
 
   themeConfig: {
     logo: { light: '/favicon.svg', dark: '/logo.svg', alt: '' },
+    socialLinks: [
+      {
+        icon: 'github',
+        link: 'https://github.com/tantal-os',
+        ariaLabel: 'GitHub'
+      }
+    ],
     search: {
       provider: 'local',
       options: {

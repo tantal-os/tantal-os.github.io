@@ -12,7 +12,7 @@ This is a mock-up: the steps are described but the buttons are disabled. Tantal 
 
 ## Prerequisites
 
-- A Pixel 8 or newer that GrapheneOS can be installed on.
+- A Pixel model supported by the Tantal release. The list is pending.
 - A Chromium-based browser with WebUSB: Chrome, Edge, Brave or Vanadium. Firefox and Safari won't work.
 - A USB cable, preferably the one that came with the phone. No USB hubs.
 - The phone is at least half charged.
@@ -60,4 +60,5 @@ Locking restores verified boot protection. On the phone, select "Lock the bootlo
 
 On boot the phone shows a yellow warning about a different operating system and a key fingerprint. Compare it with the [published fingerprint](/verify).
 
-In the setup wizard, choose Google services (microG, Google Play or nothing) and a browser (Vanadium or Titanium). After setup, turn off "OEM unlocking" in developer options.
+The setup wizard is planned to offer a choice of Google services and a
+default browser. After setup, turn off "OEM unlocking" in developer options.

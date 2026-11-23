@@ -6,22 +6,21 @@ landing:
   hero:
     title: [Your Android., With your AI.]
     text: >-
-      One design across the whole system: Material You apps that work as
-      one, colors from your wallpaper, a launcher with gestures, hidden apps
-      and deep settings, and an AI core that never leaves the phone. No Google
-      inside.
+      Tantal is Android firmware in development for Pixel phones. We're
+      building a suite of Material You apps, a customizable launcher and
+      machine learning that runs on the phone.
     follow: Follow development
     apps: See the apps
-    base: Based on GrapheneOS, with the same protection.
-    baseText: Every difference
+    base: Based on GrapheneOS.
+    baseText: Security differences
     baseLink: /docs/vs-grapheneos
     logo: Tantal logo
   apps:
     base: /apps/
-    title: Everything included
+    title: Tantal apps
     text: >-
-      The apps you use every day, made as one suite: the same Material You
-      design, colors from your wallpaper and no Google services by default.
+      The apps we're building and designing use Material You, with colors
+      drawn from your wallpaper.
     list:
       - { page: phone, icon: call, name: Phone }
       - { page: messages, icon: sms, name: Messages }
@@ -60,11 +59,13 @@ landing:
       coreNote: on the phone
       cloud: Cloud
       cloudNote: no connection
+    details: Read about the ML components
+    detailsLink: /docs/on-device-ml
   join:
     title: Tantal is in active development
     text: >-
-      There are no stable releases yet. Become part of this story: follow
-      the code, suggest ideas, report bugs.
+      The firmware is not available to install yet. Follow the code,
+      suggest ideas or report bugs on GitHub.
     contact: Contact
     contactLink: /contacts
 ---

@@ -1,6 +1,6 @@
 # Music
 
-**Designed: work on the app has not started.**
+**In development** · [Source on GitHub](https://github.com/tantal-os/music)
 
 A player for the music stored on your phone.
 
@@ -18,13 +18,18 @@ Mock-ups of the design; the app may look slightly different.
 
 ## Features
 
-- Home with recent albums and playlists.
-- Library by albums, artists and songs.
-- Now playing and the queue.
-- A player widget on the home screen.
-- Playback in the dynamic island.
+- Recently played and recently added albums.
+- Search and library views by album, artist, song, playlist or folder.
+- Playback controls in notifications and on the lock screen.
+- A reorderable queue, automatic queuing, shuffle, repeat and a sleep timer.
+- Favorites, playlists and editing tags and cover art in MP3 and FLAC files.
+
+## Planned
+
+- A home screen widget and playback controls in the dynamic island.
 
 ## Permissions and network
 
 - Access to audio files.
+- A foreground service for background playback.
 - No network access: local files only.

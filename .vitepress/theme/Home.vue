@@ -43,7 +43,6 @@ const Icon = (p: { n: string }) =>
           </a>
         </li>
       </ul>
-      <p class="note">{{ t.apps.status }}</p>
     </section>
 
     <section class="section">
@@ -71,6 +70,9 @@ const Icon = (p: { n: string }) =>
           <span class="node-icon"><Icon n="cloud" /></span>
           <b>{{ t.ai.diagram.cloud }}</b><small>{{ t.ai.diagram.cloudNote }}</small>
         </div>
+      </div>
+      <div class="actions">
+        <VPButton theme="alt" :text="t.ai.details" :href="t.ai.detailsLink" />
       </div>
     </section>
 
@@ -265,14 +267,6 @@ const Icon = (p: { n: string }) =>
 .landing .app-icon svg {
   width: 36px;
   height: 36px;
-}
-
-.landing .note {
-  margin-top: 40px;
-  max-width: 36em;
-  line-height: 1.6;
-  font-size: 15px;
-  color: var(--md-on-surface-variant);
 }
 
 .landing .points {
