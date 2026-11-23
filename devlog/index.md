@@ -1,5 +1,25 @@
 # Devlog
 
+## 2026-11-24
+
+- Split D3, the inference runtime and the LiteRT SDK into separate repositories.
+- Switched the keyboard to the shared D3 decoder. Checked CPU and TPU execution
+  on Pixel 10 Pro.
+
+## 2026-11-19
+
+- Nemotron 3.5 streaming and Omnilingual CTC ported to the TPU, compiled
+  on the PC.
+- Nemotron int8 on the phone: WER 8.5%, 0.2 of real time, 2.1 GB.
+- Worked around a TPU compiler bug in the subsampling cache.
+
+## 2026-11-18
+
+- ML service core in Rust: LiteRT C API, own test models, no NNAPI.
+- Op matrix on the TPU: 22 of 24 transformer ops, f32 and int8.
+- TPU compilation on the PC: the phone's compiler under qemu.
+- Phone runs PC bytecode: no compile, no allowlist, load 85 ms.
+
 ## 2026-11-16
 
 - Music: auto queue: random songs from the library when the queue runs
